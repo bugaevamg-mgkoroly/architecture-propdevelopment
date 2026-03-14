@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.6.0">
+  <diagram id="context" name="C4 Context - Smart Home">
+    <mxGraphModel dx="946" dy="528" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=16;fontStyle=1;fontColor=#333333;" value="C4 Context: Интеграция Умный дом" vertex="1">
+          <mxGeometry height="30" width="300" x="350" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="owner" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=none;strokeColor=#333333;fontColor=#333333;fontSize=10;" value="Собственник&#xa;[Person]" vertex="1">
+          <mxGeometry height="80" width="40" x="100" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="prop" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;fontSize=10;fontColor=#333333;align=center;" value="PropDevelopment&#xa;[Software System]&#xa;&#xa;Мобильное приложение&#xa;для собственников" vertex="1">
+          <mxGeometry height="100" width="180" x="380" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="partner" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#999999;fontSize=10;fontColor=#333333;dashed=1;" value="Платформа Умный дом&#xa;[External System]&#xa;&#xa;Партнёр: домофон,&#xa;шлагбаум" vertex="1">
+          <mxGeometry height="100" width="160" x="700" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="intercom" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#999999;fontSize=10;fontColor=#333333;dashed=1;" value="Домофон&#xa;[Device]&#xa;Биометрия" vertex="1">
+          <mxGeometry height="60" width="120" x="720" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="barrier" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#999999;fontSize=10;fontColor=#333333;dashed=1;" value="Шлагбаум&#xa;[Device]&#xa;Номера авто" vertex="1">
+          <mxGeometry height="60" width="120" x="720" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="owner" style="endArrow=classic;html=1;strokeColor=#333333;fontSize=9;fontColor=#666666;" target="prop" value="Управление">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="prop" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#333333;fontSize=9;fontColor=#666666;" target="partner" value="API (OAuth 2.0 + mTLS)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="partner" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#999999;dashed=1;fontSize=9;" target="intercom">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="partner" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#999999;dashed=1;fontSize=9;" target="barrier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
